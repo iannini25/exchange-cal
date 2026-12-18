@@ -1,5 +1,8 @@
 # exchange-cal
 
+[![CI](https://github.com/itsjobangrewal/exchange-cal/actions/workflows/ci.yml/badge.svg)](https://github.com/itsjobangrewal/exchange-cal/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Zero-dependency TypeScript exchange and futures trading calendar keyed by **ISO-10383 MIC** codes. Built on native `Intl.DateTimeFormat`—runs identically on **Node.js 18+**, **Bun**, **Deno**, **Cloudflare Workers**, **Vercel Edge**, and browsers.
 
 ## Why exchange-cal?
@@ -65,6 +68,12 @@ Missing your exchange? Adding one takes ~15 minutes—see [CONTRIBUTING.md](CONT
 npx exchange-cal list
 npx exchange-cal status XNYS
 ```
+
+## Contributing
+
+New exchanges, holiday/early-close corrections, and docs improvements are welcome — each exchange is one declarative file under `src/exchanges/`. Start with [CONTRIBUTING.md](CONTRIBUTING.md) or pick an open issue labelled `good first issue`. Missing your exchange? [Open an issue](https://github.com/itsjobangrewal/exchange-cal/issues) with its ISO-10383 MIC code.
+
+If exchange-cal saves you a timezone headache, a star helps other developers find it.
 
 ## License
 
